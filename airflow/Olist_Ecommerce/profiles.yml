@@ -1,0 +1,11 @@
+Olist_Ecommerce_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      catalog: "Olist_E-commerce"
+      schema: dbt_schema
+      host: "DATABRICKS_HOST"
+      http_path: "DATABRICKS_HTTP_PATH"
+      token: "DATABRICKS_ACCESS_TOKEN"
+      threads: 1

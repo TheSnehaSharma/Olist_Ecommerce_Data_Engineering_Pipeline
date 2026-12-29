@@ -1,0 +1,28 @@
+snapshots:
+  
+  - name: dim_customer_scd2
+    relation: ref('dim_customer')
+    config:
+      schema: gold
+      unique_key: customer_id
+      strategy: timestamp
+      updated_at: customer_updated_at
+      dbt_valid_to_current: "to_date('9999-12-31')"
+
+  - name: dim_product_scd2
+    relation: ref('dim_product')
+    config:
+      schema: gold
+      unique_key: product_id
+      strategy: timestamp
+      updated_at: product_updated_at
+      dbt_valid_to_current: "to_date('9999-12-31')"
+
+  - name: dim_seller_scd2
+    relation: ref('dim_seller')
+    config:
+      schema: gold
+      unique_key: seller_id
+      strategy: timestamp
+      updated_at: seller_updated_at
+      dbt_valid_to_current: "to_date('9999-12-31')"
